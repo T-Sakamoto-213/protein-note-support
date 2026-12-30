@@ -448,7 +448,7 @@ ${faqSection(faq)}
       <h2>次にやること</h2>
       <ul class="food-links">
         <li><a href="../foods/protein-ranking.html">たんぱく質が多い食品ランキング100</a> <span class="food-links-note">算出したPを満たす食品を探す</span></li>
-        <li><a href="../foods/">食品成分表（654品目）</a></li>
+        <li><a href="../foods/">食品成分表（655品目）</a></li>
         <li><a href="../guide/protein-tracking.html">たんぱく質の記録方法</a></li>
       </ul>
 
@@ -611,7 +611,7 @@ function proteinTracking() {
           </tbody>
         </table>
       </div>
-      <p>100gあたりの値は<a href="../foods/">食品成分表</a>で調べられます。654品目すべて、文部科学省が公表する日本食品標準成分表の収載値です。</p>
+      <p>100gあたりの値は<a href="../foods/">食品成分表</a>で調べられます。655品目を収録し、文部科学省が公表する『日本食品標準成分表（八訂）増補2023年』に基づく値などを各ページの出典とともに掲載しています。</p>
 
       <h2>2. 記録する方法の選び方</h2>
       <div class="table-wrap">
@@ -647,7 +647,7 @@ function proteinTracking() {
         <table class="food-table">
           <thead><tr><th>方法</th><th>内容</th></tr></thead>
           <tbody>
-            <tr><th>検索して記録</th><td>654品目の食品データベースから選んで重量を入れる</td></tr>
+            <tr><th>検索して記録</th><td>655品目の食品データベースから選んで重量を入れる</td></tr>
             <tr><th>写真で記録</th><td>食事の写真から食品と分量をAIが推定する</td></tr>
             <tr><th>音声で記録</th><td>食べたものを話して記録する</td></tr>
             <tr><th>ワンタップ記録</th><td>よく食べる組み合わせを保存し、次回から1タップで記録する</td></tr>
@@ -673,7 +673,7 @@ ${ctaBlock()}
   return layout({
     title: 'たんぱく質の記録方法｜計算式・続けるこつ・アプリの使い分け - プロテインノート',
     description:
-      'たんぱく質の摂取量を記録する手順を解説。100gあたりの値と重量から求める計算式、手書き・表計算・アプリの使い分け、記録が続かないときの対処、1日の目安量の決め方まで。日本食品標準成分表に基づく654品目の成分表付き。',
+      'たんぱく質の摂取量を記録する手順を解説。100gあたりの値と重量から求める計算式、手書き・表計算・アプリの使い分け、記録が続かないときの対処、1日の目安量の決め方まで。日本食品標準成分表に基づく655品目の成分表付き。',
     canonicalPath: '/guide/protein-tracking.html',
     breadcrumb: [
       { name: 'ホーム', path: '/' },
